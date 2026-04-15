@@ -1,0 +1,3923 @@
+[
+  {
+    "rank": 1,
+    "name": "Princeton University",
+    "location": "Princeton, NJ",
+    "type": "Private",
+    "tuition_international": 65210,
+    "enrollment_ug": 5800,
+    "acceptance_rate": 4,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 130,
+      "sat_policy": "Not required (test-optional as of 2026)",
+      "sat_avg": "1510-1570",
+      "act_avg": "34-36",
+      "application_fee": 70,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA (International Student Financial Aid Application)", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Engineering and Applied Science",
+      "School of Architecture",
+      "School of Public and International Affairs (Princeton School)",
+      "Undergraduate College (Arts & Sciences — Humanities, Social Sciences, Natural Sciences)"
+    ],
+    "popular_majors": ["Computer Science", "Economics", "Public Policy", "History", "Mathematics", "Physics", "Molecular Biology", "Mechanical & Aerospace Engineering", "Electrical & Computer Engineering", "Operations Research & Financial Engineering"]
+  },
+  {
+    "rank": 2,
+    "name": "Massachusetts Institute of Technology",
+    "location": "Cambridge, MA",
+    "type": "Private",
+    "tuition_international": 59320,
+    "enrollment_ug": 4500,
+    "acceptance_rate": 4,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required (reinstated 2026)",
+      "sat_avg": "1520-1580",
+      "act_avg": "35-36",
+      "application_fee": 75,
+      "application_platform": "MIT Application (MyMIT portal)",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank certification"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 6",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Engineering",
+      "School of Science",
+      "School of Architecture and Planning",
+      "Sloan School of Management",
+      "School of Humanities, Arts, and Social Sciences"
+    ],
+    "popular_majors": ["Computer Science & Engineering", "Electrical Engineering", "Mechanical Engineering", "Mathematics", "Physics", "Biological Engineering", "Aerospace Engineering", "Chemical Engineering", "Economics", "Brain & Cognitive Sciences"]
+  },
+  {
+    "rank": 3,
+    "name": "Harvard University",
+    "location": "Cambridge, MA",
+    "type": "Private",
+    "tuition_international": 64310,
+    "enrollment_ug": 7000,
+    "acceptance_rate": 3,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 130,
+      "sat_policy": "Required (reinstated 2026)",
+      "sat_avg": "1510-1580",
+      "act_avg": "34-36",
+      "application_fee": 85,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "IDOC", "Tax documents or equivalent"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": true,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Harvard College (Faculty of Arts and Sciences)",
+      "John A. Paulson School of Engineering and Applied Sciences"
+    ],
+    "popular_majors": ["Economics", "Computer Science", "Government", "Social Studies", "History", "Applied Mathematics", "Neurobiology", "Statistics", "Sociology", "Psychology"]
+  },
+  {
+    "rank": 4,
+    "name": "Stanford University",
+    "location": "Stanford, CA",
+    "type": "Private",
+    "tuition_international": 67731,
+    "enrollment_ug": 7500,
+    "acceptance_rate": 4,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 130,
+      "sat_policy": "Required (reinstated 2025-2026)",
+      "sat_avg": "1500-1570",
+      "act_avg": "34-36",
+      "application_fee": 90,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "IDOC", "International supplement"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": true,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Humanities and Sciences",
+      "School of Engineering",
+      "School of Earth, Energy & Environmental Sciences"
+    ],
+    "popular_majors": ["Computer Science", "Engineering", "Human Biology", "Economics", "Management Science & Engineering", "Symbolic Systems", "International Relations", "Mathematics", "Biology", "Psychology"]
+  },
+  {
+    "rank": 4,
+    "name": "Yale University",
+    "location": "New Haven, CT",
+    "type": "Private",
+    "tuition_international": 69900,
+    "enrollment_ug": 6900,
+    "acceptance_rate": 4,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required (reinstated 2026)",
+      "sat_avg": "1510-1570",
+      "act_avg": "34-36",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App or QuestBridge",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": true,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 2",
+        "financial_aid_deadline": "March 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Yale College (Arts & Sciences)",
+      "School of Engineering & Applied Science"
+    ],
+    "popular_majors": ["Economics", "Political Science", "History", "Computer Science", "Biology", "Mathematics", "English", "Psychology", "Molecular Biophysics & Biochemistry", "Architecture"]
+  },
+  {
+    "rank": 6,
+    "name": "University of Chicago",
+    "location": "Chicago, IL",
+    "type": "Private",
+    "tuition_international": 71100,
+    "enrollment_ug": 7000,
+    "acceptance_rate": 5,
+    "international_requirements": {
+      "toefl_minimum": 104,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 130,
+      "sat_policy": "Required (reinstated 2025-2026)",
+      "sat_avg": "1510-1570",
+      "act_avg": "34-36",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App or UChicago App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 3",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "The College (Biological Sciences, Humanities, New Collegiate, Physical Sciences, Social Sciences divisions)"
+    ],
+    "popular_majors": ["Economics", "Mathematics", "Computer Science", "Biology", "Public Policy", "Political Science", "Statistics", "Physics", "English", "Philosophy"]
+  },
+  {
+    "rank": 7,
+    "name": "Duke University",
+    "location": "Durham, NC",
+    "type": "Private",
+    "tuition_international": 70265,
+    "enrollment_ug": 6900,
+    "acceptance_rate": 5,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 130,
+      "sat_policy": "Required",
+      "sat_avg": "1500-1570",
+      "act_avg": "34-36",
+      "application_fee": 85,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 3",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Trinity College of Arts & Sciences",
+      "Pratt School of Engineering"
+    ],
+    "popular_majors": ["Computer Science", "Economics", "Public Policy", "Biology", "Biomedical Engineering", "Electrical & Computer Engineering", "Mechanical Engineering", "Political Science", "Psychology", "Chemistry"]
+  },
+  {
+    "rank": 7,
+    "name": "Johns Hopkins University",
+    "location": "Baltimore, MD",
+    "type": "Private",
+    "tuition_international": 66670,
+    "enrollment_ug": 6100,
+    "acceptance_rate": 6,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1500-1560",
+      "act_avg": "34-36",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation; WES evaluation recommended",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Krieger School of Arts and Sciences",
+      "Whiting School of Engineering",
+      "Peabody Institute (Music)"
+    ],
+    "popular_majors": ["Biomedical Engineering", "Public Health", "Neuroscience", "Computer Science", "Molecular & Cellular Biology", "International Studies", "Economics", "Applied Mathematics & Statistics", "Chemical & Biomolecular Engineering", "Biophysics"]
+  },
+  {
+    "rank": 7,
+    "name": "Northwestern University",
+    "location": "Evanston, IL",
+    "type": "Private",
+    "tuition_international": 69375,
+    "enrollment_ug": 8000,
+    "acceptance_rate": 7,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1500-1560",
+      "act_avg": "34-36",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 2",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Weinberg College of Arts and Sciences",
+      "McCormick School of Engineering and Applied Science",
+      "School of Communication",
+      "Medill School of Journalism, Media, Integrated Marketing Communications",
+      "Bienen School of Music",
+      "School of Education and Social Policy"
+    ],
+    "popular_majors": ["Economics", "Journalism", "Computer Science", "Engineering", "Communication Studies", "Theatre", "Biology", "Psychology", "Political Science", "Music"]
+  },
+  {
+    "rank": 7,
+    "name": "University of Pennsylvania",
+    "location": "Philadelphia, PA",
+    "type": "Private",
+    "tuition_international": 63204,
+    "enrollment_ug": 10000,
+    "acceptance_rate": 6,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required (reinstated 2025-2026)",
+      "sat_avg": "1500-1570",
+      "act_avg": "34-36",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Tax documents"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts & Sciences",
+      "School of Engineering and Applied Science (SEAS)",
+      "Wharton School of Business",
+      "School of Nursing"
+    ],
+    "popular_majors": ["Finance", "Economics", "Nursing", "Computer Science", "Biology", "Philosophy Politics Economics", "Management", "Mechanical Engineering", "Systems Engineering", "Cognitive Science"]
+  },
+  {
+    "rank": 11,
+    "name": "California Institute of Technology",
+    "location": "Pasadena, CA",
+    "type": "Private",
+    "tuition_international": 65622,
+    "enrollment_ug": 1000,
+    "acceptance_rate": 3,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": null,
+      "sat_policy": "Required",
+      "sat_avg": "1530-1580",
+      "act_avg": "35-36",
+      "application_fee": 75,
+      "application_platform": "Caltech Application or Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 3",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Division of Biology and Biological Engineering",
+      "Division of Chemistry and Chemical Engineering",
+      "Division of Engineering and Applied Science",
+      "Division of Geological and Planetary Sciences",
+      "Division of the Humanities and Social Sciences",
+      "Division of Physics, Mathematics and Astronomy"
+    ],
+    "popular_majors": ["Computer Science", "Mechanical Engineering", "Physics", "Mathematics", "Electrical Engineering", "Chemical Engineering", "Biology", "Astrophysics", "Bioengineering", "Geology"]
+  },
+  {
+    "rank": 12,
+    "name": "Cornell University",
+    "location": "Ithaca, NY",
+    "type": "Private",
+    "tuition_international": 71266,
+    "enrollment_ug": 16000,
+    "acceptance_rate": 8,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required (reinstated 2025-2026)",
+      "sat_avg": "1480-1560",
+      "act_avg": "34-35",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 2",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts & Sciences",
+      "College of Engineering",
+      "College of Agriculture and Life Sciences",
+      "College of Architecture, Art, and Planning",
+      "College of Human Ecology",
+      "School of Hotel Administration (SC Johnson College)",
+      "Charles H. Dyson School of Applied Economics and Management",
+      "School of Industrial and Labor Relations"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Engineering", "Hotel Administration", "Economics", "Agricultural Sciences", "Architecture", "Information Science", "Applied Economics", "Industrial & Labor Relations"]
+  },
+  {
+    "rank": 13,
+    "name": "Brown University",
+    "location": "Providence, RI",
+    "type": "Private",
+    "tuition_international": 71700,
+    "enrollment_ug": 7300,
+    "acceptance_rate": 5,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required (reinstated 2025-2026)",
+      "sat_avg": "1490-1560",
+      "act_avg": "34-36",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App or QuestBridge",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "The College (Open Curriculum — no core requirements)",
+      "School of Engineering",
+      "School of Public Health (select undergrad programs)"
+    ],
+    "popular_majors": ["Computer Science", "Economics", "Biology", "Applied Mathematics", "International Relations", "Political Science", "Engineering", "Neuroscience", "History", "English"]
+  },
+  {
+    "rank": 13,
+    "name": "Dartmouth College",
+    "location": "Hanover, NH",
+    "type": "Private",
+    "tuition_international": 69207,
+    "enrollment_ug": 4500,
+    "acceptance_rate": 6,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required (reinstated 2025-2026)",
+      "sat_avg": "1490-1560",
+      "act_avg": "33-35",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App or QuestBridge",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": true,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Arts & Sciences",
+      "Thayer School of Engineering"
+    ],
+    "popular_majors": ["Economics", "Government", "Computer Science", "Engineering Sciences", "History", "Mathematics", "Biology", "English", "Geography", "Quantitative Social Science"]
+  },
+  {
+    "rank": 15,
+    "name": "Columbia University",
+    "location": "New York, NY",
+    "type": "Private",
+    "tuition_international": 71170,
+    "enrollment_ug": 6700,
+    "acceptance_rate": 4,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional (as of 2026)",
+      "sat_avg": "1500-1560",
+      "act_avg": "34-36",
+      "application_fee": 85,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Columbia College",
+      "Fu Foundation School of Engineering and Applied Science (SEAS)",
+      "School of General Studies"
+    ],
+    "popular_majors": ["Computer Science", "Economics", "Political Science", "History", "Psychology", "Biology", "English", "Financial Engineering", "Creative Writing", "Neuroscience"]
+  },
+  {
+    "rank": 15,
+    "name": "University of California, Berkeley",
+    "location": "Berkeley, CA",
+    "type": "Public",
+    "tuition_international": 44734,
+    "enrollment_ug": 32000,
+    "acceptance_rate": 11,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 115,
+      "sat_policy": "Not considered (UC test-free policy)",
+      "sat_avg": "N/A",
+      "act_avg": "N/A",
+      "application_fee": 80,
+      "application_platform": "UC Application",
+      "financial_docs": ["Bank statements", "Sponsor letter (no CSS Profile)"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 30",
+        "financial_aid_deadline": "March 2 (Cal Grant/FAFSA — US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Letters & Science",
+      "College of Engineering",
+      "College of Chemistry",
+      "College of Environmental Design",
+      "College of Natural Resources",
+      "Haas School of Business",
+      "Rausser College of Natural Resources"
+    ],
+    "popular_majors": ["Computer Science", "Electrical Engineering & Computer Sciences", "Economics", "Data Science", "Molecular & Cell Biology", "Political Science", "Business Administration", "Mechanical Engineering", "Psychology", "Applied Mathematics"]
+  },
+  {
+    "rank": 17,
+    "name": "Rice University",
+    "location": "Houston, TX",
+    "type": "Private",
+    "tuition_international": 66540,
+    "enrollment_ug": 4300,
+    "acceptance_rate": 8,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1500-1560",
+      "act_avg": "34-36",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 6",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Wiess School of Natural Sciences",
+      "George R. Brown School of Engineering",
+      "School of Humanities",
+      "School of Social Sciences",
+      "School of Architecture",
+      "Shepherd School of Music"
+    ],
+    "popular_majors": ["Computer Science", "Mechanical Engineering", "Economics", "Bioengineering", "Electrical Engineering", "Cognitive Sciences", "Kinesiology", "Chemistry", "Sport Management", "Architecture"]
+  },
+  {
+    "rank": 17,
+    "name": "University of California, Los Angeles",
+    "location": "Los Angeles, CA",
+    "type": "Public",
+    "tuition_international": 53302,
+    "enrollment_ug": 32000,
+    "acceptance_rate": 9,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Not considered (UC test-free policy)",
+      "sat_avg": "N/A",
+      "act_avg": "N/A",
+      "application_fee": 80,
+      "application_platform": "UC Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 30",
+        "financial_aid_deadline": "March 2 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Letters and Science",
+      "Henry Samueli School of Engineering and Applied Science",
+      "School of the Arts and Architecture",
+      "Herb Alpert School of Music",
+      "School of Nursing",
+      "School of Theater, Film and Television"
+    ],
+    "popular_majors": ["Biology", "Economics", "Political Science", "Psychology", "Computer Science", "Sociology", "Communication", "Business Economics", "Psychobiology", "Mathematics"]
+  },
+  {
+    "rank": 17,
+    "name": "Vanderbilt University",
+    "location": "Nashville, TN",
+    "type": "Private",
+    "tuition_international": 67934,
+    "enrollment_ug": 7000,
+    "acceptance_rate": 6,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1490-1560",
+      "act_avg": "34-36",
+      "application_fee": 50,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Science",
+      "School of Engineering",
+      "Peabody College of Education and Human Development",
+      "Blair School of Music"
+    ],
+    "popular_majors": ["Economics", "Computer Science", "Medicine Health & Society", "Political Science", "Neuroscience", "Engineering Science", "Human & Organizational Development", "Mathematics", "Biomedical Engineering", "Psychology"]
+  },
+  {
+    "rank": 20,
+    "name": "Carnegie Mellon University",
+    "location": "Pittsburgh, PA",
+    "type": "Private",
+    "tuition_international": 67020,
+    "enrollment_ug": 7300,
+    "acceptance_rate": 11,
+    "international_requirements": {
+      "toefl_minimum": 102,
+      "ielts_minimum": 7.5,
+      "duolingo_minimum": 125,
+      "sat_policy": "Required",
+      "sat_avg": "1490-1560",
+      "act_avg": "34-36",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 3",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Carnegie Institute of Technology (Engineering)",
+      "College of Fine Arts",
+      "Dietrich College of Humanities and Social Sciences",
+      "Mellon College of Science",
+      "School of Computer Science",
+      "Tepper School of Business",
+      "School of Information Systems and Management"
+    ],
+    "popular_majors": ["Computer Science", "Electrical & Computer Engineering", "Mechanical Engineering", "Information Systems", "Statistics & Data Science", "Business Administration", "Drama", "Architecture", "Physics", "Artificial Intelligence"]
+  },
+  {
+    "rank": 20,
+    "name": "University of Michigan, Ann Arbor",
+    "location": "Ann Arbor, MI",
+    "type": "Public",
+    "tuition_international": 63962,
+    "enrollment_ug": 32000,
+    "acceptance_rate": 18,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 130,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1380-1540",
+      "act_avg": "32-35",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Declaration of Finances form"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "April 30 (limited intl aid)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Literature, Science, and the Arts (LSA)",
+      "College of Engineering",
+      "Ross School of Business",
+      "School of Kinesiology",
+      "School of Music, Theatre & Dance",
+      "Stamps School of Art & Design",
+      "Taubman College of Architecture and Urban Planning",
+      "School of Nursing",
+      "School of Environment and Sustainability"
+    ],
+    "popular_majors": ["Computer Science", "Economics", "Business", "Psychology", "Mechanical Engineering", "Electrical Engineering", "Information Science", "Biology", "Political Science", "Neuroscience"]
+  },
+  {
+    "rank": 20,
+    "name": "University of Notre Dame",
+    "location": "Notre Dame, IN",
+    "type": "Private",
+    "tuition_international": 67607,
+    "enrollment_ug": 8000,
+    "acceptance_rate": 13,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1430-1540",
+      "act_avg": "33-35",
+      "application_fee": 75,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Letters",
+      "College of Science",
+      "College of Engineering",
+      "Mendoza College of Business",
+      "School of Architecture"
+    ],
+    "popular_majors": ["Finance", "Economics", "Political Science", "Computer Science", "Neuroscience", "Science Preprofessional", "Accounting", "Mechanical Engineering", "Psychology", "Biological Sciences"]
+  },
+  {
+    "rank": 20,
+    "name": "Washington University in St. Louis",
+    "location": "St. Louis, MO",
+    "type": "Private",
+    "tuition_international": 68240,
+    "enrollment_ug": 8100,
+    "acceptance_rate": 12,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1490-1560",
+      "act_avg": "33-35",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts & Sciences",
+      "McKelvey School of Engineering",
+      "Olin Business School",
+      "Sam Fox School of Design & Visual Arts",
+      "Brown School of Social Work, Public Health, and Social Policy"
+    ],
+    "popular_majors": ["Computer Science", "Finance", "Biology", "Economics", "Political Science", "Biomedical Engineering", "Psychological & Brain Sciences", "Mechanical Engineering", "Chemistry", "Architecture"]
+  },
+  {
+    "rank": 24,
+    "name": "Emory University",
+    "location": "Atlanta, GA",
+    "type": "Private",
+    "tuition_international": 67080,
+    "enrollment_ug": 8000,
+    "acceptance_rate": 11,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1420-1530",
+      "act_avg": "32-35",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Emory College of Arts and Sciences",
+      "Oxford College (2-year liberal arts, transfers to Emory College)",
+      "Goizueta Business School",
+      "Nell Hodgson Woodruff School of Nursing"
+    ],
+    "popular_majors": ["Business", "Biology", "Neuroscience & Behavioral Biology", "Economics", "Computer Science", "Political Science", "Chemistry", "Psychology", "Quantitative Sciences", "Human Health"]
+  },
+  {
+    "rank": 24,
+    "name": "Georgetown University",
+    "location": "Washington, DC",
+    "type": "Private",
+    "tuition_international": 71136,
+    "enrollment_ug": 7500,
+    "acceptance_rate": 12,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1420-1540",
+      "act_avg": "32-35",
+      "application_fee": 75,
+      "application_platform": "Georgetown Application (own portal)",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 10",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Georgetown College (Arts & Sciences)",
+      "McDonough School of Business",
+      "Edmund A. Walsh School of Foreign Service",
+      "School of Nursing & Health Studies",
+      "School of Continuing Studies"
+    ],
+    "popular_majors": ["International Relations", "Government", "Finance", "Biology", "Nursing", "Economics", "Political Economy", "Computer Science", "Foreign Service", "Theology"]
+  },
+  {
+    "rank": 26,
+    "name": "University of North Carolina at Chapel Hill",
+    "location": "Chapel Hill, NC",
+    "type": "Public",
+    "tuition_international": 43152,
+    "enrollment_ug": 20000,
+    "acceptance_rate": 17,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1340-1510",
+      "act_avg": "30-34",
+      "application_fee": 85,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor affidavit of support"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "October 15",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts & Sciences",
+      "School of Education",
+      "Hussman School of Journalism and Media",
+      "School of Nursing",
+      "Gillings School of Global Public Health",
+      "School of Information and Library Science",
+      "Kenan-Flagler Business School (minor only for UG)"
+    ],
+    "popular_majors": ["Biology", "Computer Science", "Economics", "Business Administration", "Psychology", "Political Science", "Media & Journalism", "Exercise & Sport Science", "Communications", "Chemistry"]
+  },
+  {
+    "rank": 26,
+    "name": "University of Virginia",
+    "location": "Charlottesville, VA",
+    "type": "Public",
+    "tuition_international": 58014,
+    "enrollment_ug": 17000,
+    "acceptance_rate": 19,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1380-1520",
+      "act_avg": "32-35",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Declaration of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts & Sciences",
+      "School of Engineering and Applied Science",
+      "McIntire School of Commerce",
+      "School of Architecture",
+      "School of Nursing",
+      "Batten School of Leadership and Public Policy",
+      "School of Education and Human Development"
+    ],
+    "popular_majors": ["Economics", "Commerce", "Computer Science", "Biology", "Liberal Arts", "Political Philosophy", "Mechanical Engineering", "Systems Engineering", "Psychology", "Media Studies"]
+  },
+  {
+    "rank": 28,
+    "name": "University of Southern California",
+    "location": "Los Angeles, CA",
+    "type": "Private",
+    "tuition_international": 68237,
+    "enrollment_ug": 21000,
+    "acceptance_rate": 12,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1420-1530",
+      "act_avg": "32-35",
+      "application_fee": 85,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "Bank statements", "Certification of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 13"
+      }
+    },
+    "schools_and_colleges": [
+      "Dornsife College of Letters, Arts and Sciences",
+      "Viterbi School of Engineering",
+      "Marshall School of Business",
+      "Annenberg School for Communication and Journalism",
+      "School of Cinematic Arts",
+      "Thornton School of Music",
+      "Roski School of Art and Design",
+      "School of Architecture",
+      "Iovine and Young Academy",
+      "Glorya Kaufman School of Dance",
+      "School of Dramatic Arts"
+    ],
+    "popular_majors": ["Business Administration", "Computer Science", "Communication", "Film & TV Production", "Biology", "Journalism", "Architecture", "Economics", "Engineering", "Music"]
+  },
+  {
+    "rank": 29,
+    "name": "University of California, San Diego",
+    "location": "La Jolla, CA",
+    "type": "Public",
+    "tuition_international": 58107,
+    "enrollment_ug": 33000,
+    "acceptance_rate": 24,
+    "international_requirements": {
+      "toefl_minimum": 83,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 115,
+      "sat_policy": "Not considered (UC test-free policy)",
+      "sat_avg": "N/A",
+      "act_avg": "N/A",
+      "application_fee": 80,
+      "application_platform": "UC Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 30",
+        "financial_aid_deadline": "March 2 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "Division of Arts and Humanities",
+      "Division of Biological Sciences",
+      "Division of Physical Sciences",
+      "Division of Social Sciences",
+      "Jacobs School of Engineering",
+      "Rady School of Management (select UG programs)"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Economics", "Cognitive Science", "Data Science", "Electrical & Computer Engineering", "Mechanical Engineering", "Communication", "Mathematics", "Bioengineering"]
+  },
+  {
+    "rank": 30,
+    "name": "University of Florida",
+    "location": "Gainesville, FL",
+    "type": "Public",
+    "tuition_international": 30886,
+    "enrollment_ug": 35000,
+    "acceptance_rate": 23,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 105,
+      "sat_policy": "Required",
+      "sat_avg": "1300-1460",
+      "act_avg": "29-33",
+      "application_fee": 30,
+      "application_platform": "Common App or Coalition App or UF Application",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Certification Form"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 1",
+        "financial_aid_deadline": "December 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts and Sciences",
+      "Herbert Wertheim College of Engineering",
+      "Warrington College of Business",
+      "College of Agricultural and Life Sciences",
+      "College of Design, Construction and Planning",
+      "College of Education",
+      "College of Health and Human Performance",
+      "College of Journalism and Communications",
+      "College of Nursing",
+      "College of the Arts"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Finance", "Mechanical Engineering", "Psychology", "Business Administration", "Journalism", "Health Science", "Political Science", "Accounting"]
+  },
+  {
+    "rank": 30,
+    "name": "University of Texas at Austin",
+    "location": "Austin, TX",
+    "type": "Public",
+    "tuition_international": 41070,
+    "enrollment_ug": 41000,
+    "acceptance_rate": 29,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Required for some programs",
+      "sat_avg": "1230-1470",
+      "act_avg": "27-33",
+      "application_fee": 90,
+      "application_platform": "ApplyTexas or Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Support Declaration"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "December 1",
+        "financial_aid_deadline": "March 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts",
+      "Cockrell School of Engineering",
+      "McCombs School of Business",
+      "Moody College of Communication",
+      "College of Natural Sciences",
+      "College of Fine Arts",
+      "School of Architecture",
+      "School of Geosciences",
+      "School of Nursing",
+      "School of Education",
+      "School of Information",
+      "Jackson School of Geosciences"
+    ],
+    "popular_majors": ["Computer Science", "Business", "Engineering", "Biology", "Economics", "Communication", "Government", "Finance", "Accounting", "Electrical Engineering"]
+  },
+  {
+    "rank": 32,
+    "name": "Georgia Institute of Technology",
+    "location": "Atlanta, GA",
+    "type": "Public",
+    "tuition_international": 33596,
+    "enrollment_ug": 18000,
+    "acceptance_rate": 17,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 115,
+      "sat_policy": "Required",
+      "sat_avg": "1390-1530",
+      "act_avg": "32-35",
+      "application_fee": 85,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Certification of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 6",
+        "financial_aid_deadline": "February 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Computing",
+      "College of Engineering",
+      "College of Sciences",
+      "College of Design",
+      "Ivan Allen College of Liberal Arts",
+      "Scheller College of Business"
+    ],
+    "popular_majors": ["Computer Science", "Mechanical Engineering", "Industrial Engineering", "Electrical Engineering", "Biomedical Engineering", "Business Administration", "Aerospace Engineering", "Chemical Engineering", "Computer Engineering", "Civil Engineering"]
+  },
+  {
+    "rank": 32,
+    "name": "New York University",
+    "location": "New York, NY",
+    "type": "Private",
+    "tuition_international": 65622,
+    "enrollment_ug": 30000,
+    "acceptance_rate": 12,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.5,
+      "duolingo_minimum": 125,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1410-1540",
+      "act_avg": "32-35",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "Bank statements", "Certification of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation; WES evaluation recommended",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Science",
+      "Tandon School of Engineering",
+      "Stern School of Business",
+      "Tisch School of the Arts",
+      "Gallatin School of Individualized Study",
+      "Steinhardt School of Culture, Education, and Human Development",
+      "Silver School of Social Work",
+      "School of Professional Studies",
+      "Liberal Studies",
+      "Rory Meyers College of Nursing",
+      "NYU Abu Dhabi",
+      "NYU Shanghai"
+    ],
+    "popular_majors": ["Liberal Studies", "Economics", "Computer Science", "Business", "Film & TV", "Nursing", "Data Science", "Psychology", "Drama", "Media & Communications"]
+  },
+  {
+    "rank": 32,
+    "name": "University of California, Davis",
+    "location": "Davis, CA",
+    "type": "Public",
+    "tuition_international": 52536,
+    "enrollment_ug": 31000,
+    "acceptance_rate": 37,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 115,
+      "sat_policy": "Not considered (UC test-free policy)",
+      "sat_avg": "N/A",
+      "act_avg": "N/A",
+      "application_fee": 80,
+      "application_platform": "UC Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 30",
+        "financial_aid_deadline": "March 2 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Letters and Science",
+      "College of Engineering",
+      "College of Agricultural and Environmental Sciences",
+      "College of Biological Sciences"
+    ],
+    "popular_majors": ["Biology", "Psychology", "Economics", "Computer Science", "Managerial Economics", "Neurobiology", "Animal Science", "Political Science", "Sociology", "Biotechnology"]
+  },
+  {
+    "rank": 32,
+    "name": "University of California, Irvine",
+    "location": "Irvine, CA",
+    "type": "Public",
+    "tuition_international": 52536,
+    "enrollment_ug": 30000,
+    "acceptance_rate": 21,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Not considered (UC test-free policy)",
+      "sat_avg": "N/A",
+      "act_avg": "N/A",
+      "application_fee": 80,
+      "application_platform": "UC Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 30",
+        "financial_aid_deadline": "March 2 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Biological Sciences",
+      "School of Business (Paul Merage)",
+      "School of Education",
+      "School of Engineering (Henry Samueli)",
+      "School of Humanities",
+      "School of Information and Computer Sciences (Donald Bren)",
+      "School of Physical Sciences",
+      "School of Social Ecology",
+      "School of Social Sciences",
+      "Claire Trevor School of the Arts",
+      "School of Nursing",
+      "School of Pharmacy & Pharmaceutical Sciences"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Business Economics", "Criminology", "Psychology", "Public Health", "Data Science", "Nursing", "Mechanical Engineering", "Political Science"]
+  },
+  {
+    "rank": 36,
+    "name": "Boston College",
+    "location": "Chestnut Hill, MA",
+    "type": "Private",
+    "tuition_international": 72180,
+    "enrollment_ug": 9400,
+    "acceptance_rate": 16,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.5,
+      "duolingo_minimum": 120,
+      "sat_policy": "Required",
+      "sat_avg": "1420-1520",
+      "act_avg": "33-35",
+      "application_fee": 80,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Morrissey College of Arts and Sciences",
+      "Carroll School of Management",
+      "Lynch School of Education and Human Development",
+      "Connell School of Nursing",
+      "Woods College of Advancing Studies"
+    ],
+    "popular_majors": ["Finance", "Economics", "Biology", "Computer Science", "Political Science", "Psychology", "Accounting", "Nursing", "Communication", "Applied Psychology"]
+  },
+  {
+    "rank": 36,
+    "name": "Tufts University",
+    "location": "Medford, MA",
+    "type": "Private",
+    "tuition_international": 71982,
+    "enrollment_ug": 6700,
+    "acceptance_rate": 10,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1430-1530",
+      "act_avg": "33-35",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Arts and Sciences",
+      "School of Engineering",
+      "School of the Museum of Fine Arts (SMFA)"
+    ],
+    "popular_majors": ["Computer Science", "Economics", "International Relations", "Biology", "Political Science", "Engineering", "Psychology", "Mathematics", "English", "Child Study & Human Development"]
+  },
+  {
+    "rank": 36,
+    "name": "University of Illinois Urbana-Champaign",
+    "location": "Champaign, IL",
+    "type": "Public",
+    "tuition_international": 38398,
+    "enrollment_ug": 34000,
+    "acceptance_rate": 43,
+    "international_requirements": {
+      "toefl_minimum": 103,
+      "ielts_minimum": 7.5,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1310-1500",
+      "act_avg": "29-34",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Declaration of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "March 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts & Sciences",
+      "Grainger College of Engineering",
+      "Gies College of Business",
+      "College of Agricultural, Consumer and Environmental Sciences",
+      "College of Applied Health Sciences",
+      "College of Education",
+      "College of Fine and Applied Arts",
+      "College of Media",
+      "School of Information Sciences",
+      "School of Social Work"
+    ],
+    "popular_majors": ["Computer Science", "Engineering", "Business", "Accounting", "Information Sciences", "Economics", "Biology", "Psychology", "Agricultural Sciences", "Statistics"]
+  },
+  {
+    "rank": 36,
+    "name": "University of Wisconsin-Madison",
+    "location": "Madison, WI",
+    "type": "Public",
+    "tuition_international": 44210,
+    "enrollment_ug": 33000,
+    "acceptance_rate": 43,
+    "international_requirements": {
+      "toefl_minimum": 95,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 115,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1300-1470",
+      "act_avg": "28-33",
+      "application_fee": 70,
+      "application_platform": "Common App or UW Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Letters & Science",
+      "College of Engineering",
+      "Wisconsin School of Business",
+      "College of Agricultural and Life Sciences",
+      "School of Education",
+      "School of Human Ecology",
+      "School of Nursing",
+      "School of Pharmacy"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Economics", "Finance", "Political Science", "Psychology", "Communication", "Engineering Mechanics", "Data Science", "Genetics"]
+  },
+  {
+    "rank": 40,
+    "name": "University of California, Santa Barbara",
+    "location": "Santa Barbara, CA",
+    "type": "Public",
+    "tuition_international": 52536,
+    "enrollment_ug": 23000,
+    "acceptance_rate": 26,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Not considered (UC test-free policy)",
+      "sat_avg": "N/A",
+      "act_avg": "N/A",
+      "application_fee": 80,
+      "application_platform": "UC Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 30",
+        "financial_aid_deadline": "March 2 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Letters and Science",
+      "College of Engineering",
+      "College of Creative Studies"
+    ],
+    "popular_majors": ["Economics", "Communication", "Sociology", "Biology", "Computer Science", "Psychological & Brain Sciences", "Statistics", "Political Science", "Mechanical Engineering", "Environmental Studies"]
+  },
+  {
+    "rank": 41,
+    "name": "Ohio State University",
+    "location": "Columbus, OH",
+    "type": "Public",
+    "tuition_international": 42423,
+    "enrollment_ug": 47000,
+    "acceptance_rate": 53,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1220-1400",
+      "act_avg": "27-32",
+      "application_fee": 60,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Guarantee Form"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering",
+      "Fisher College of Business",
+      "College of Education and Human Ecology",
+      "College of Food, Agricultural, and Environmental Sciences",
+      "College of Nursing",
+      "College of Public Health",
+      "College of Social Work",
+      "School of Communication",
+      "School of Environment and Natural Resources",
+      "Austin E. Knowlton School of Architecture",
+      "John Glenn College of Public Affairs"
+    ],
+    "popular_majors": ["Finance", "Psychology", "Biology", "Computer Science & Engineering", "Communication", "Nursing", "Marketing", "Mechanical Engineering", "Political Science", "Accounting"]
+  },
+  {
+    "rank": 42,
+    "name": "Boston University",
+    "location": "Boston, MA",
+    "type": "Private",
+    "tuition_international": 69870,
+    "enrollment_ug": 18000,
+    "acceptance_rate": 14,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1370-1510",
+      "act_avg": "32-35",
+      "application_fee": 80,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "Bank statements", "Certification of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts & Sciences",
+      "College of Engineering",
+      "Questrom School of Business",
+      "College of Communication",
+      "College of Fine Arts",
+      "Wheelock College of Education & Human Development",
+      "School of Hospitality Administration",
+      "College of Health & Rehabilitation Sciences (Sargent)",
+      "College of General Studies",
+      "Pardee School of Global Studies",
+      "Faculty of Computing & Data Sciences"
+    ],
+    "popular_majors": ["Business", "Communication", "Computer Science", "Engineering", "Biology", "Economics", "International Relations", "Psychology", "Journalism", "Film & TV"]
+  },
+  {
+    "rank": 42,
+    "name": "Rutgers University-New Brunswick",
+    "location": "New Brunswick, NJ",
+    "type": "Public",
+    "tuition_international": 35758,
+    "enrollment_ug": 36000,
+    "acceptance_rate": 60,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1210-1410",
+      "act_avg": "27-32",
+      "application_fee": 70,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "March 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Arts and Sciences",
+      "School of Engineering",
+      "Rutgers Business School",
+      "School of Environmental and Biological Sciences",
+      "School of Communication and Information",
+      "Edward J. Bloustein School of Planning and Public Policy",
+      "Mason Gross School of the Arts",
+      "School of Management and Labor Relations",
+      "Ernest Mario School of Pharmacy",
+      "School of Nursing"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Business", "Psychology", "Information Technology", "Pharmacy", "Engineering", "Economics", "Political Science", "Communication"]
+  },
+  {
+    "rank": 42,
+    "name": "University of Maryland, College Park",
+    "location": "College Park, MD",
+    "type": "Public",
+    "tuition_international": 40306,
+    "enrollment_ug": 31000,
+    "acceptance_rate": 45,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1310-1480",
+      "act_avg": "30-34",
+      "application_fee": 75,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Certification of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 20",
+        "financial_aid_deadline": "February 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Humanities",
+      "College of Behavioral and Social Sciences",
+      "Robert H. Smith School of Business",
+      "College of Computer, Mathematical, and Natural Sciences",
+      "A. James Clark School of Engineering",
+      "College of Education",
+      "College of Information Studies",
+      "Philip Merrill College of Journalism",
+      "School of Architecture, Planning and Preservation",
+      "College of Agriculture and Natural Resources",
+      "School of Public Health",
+      "School of Public Policy"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Information Science", "Government & Politics", "Economics", "Finance", "Criminology", "Engineering", "Psychology", "Kinesiology"]
+  },
+  {
+    "rank": 42,
+    "name": "University of Washington",
+    "location": "Seattle, WA",
+    "type": "Public",
+    "tuition_international": 41974,
+    "enrollment_ug": 36000,
+    "acceptance_rate": 48,
+    "international_requirements": {
+      "toefl_minimum": 92,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1260-1460",
+      "act_avg": "28-33",
+      "application_fee": 90,
+      "application_platform": "Coalition App or UW Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "November 15",
+        "financial_aid_deadline": "January 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts & Sciences",
+      "College of Engineering",
+      "Foster School of Business",
+      "College of the Environment",
+      "College of Education",
+      "School of Nursing",
+      "Information School (iSchool)",
+      "College of Built Environments",
+      "School of Social Work"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Business", "Engineering", "Informatics", "Communication", "Psychology", "Economics", "Biochemistry", "Political Science"]
+  },
+  {
+    "rank": 46,
+    "name": "Lehigh University",
+    "location": "Bethlehem, PA",
+    "type": "Private",
+    "tuition_international": 66810,
+    "enrollment_ug": 5300,
+    "acceptance_rate": 32,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 115,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1330-1470",
+      "act_avg": "30-34",
+      "application_fee": 70,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 15",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "P.C. Rossin College of Engineering and Applied Science",
+      "College of Business",
+      "College of Health",
+      "College of Education"
+    ],
+    "popular_majors": ["Finance", "Mechanical Engineering", "Accounting", "Computer Science", "Industrial Engineering", "Marketing", "Biology", "Chemical Engineering", "Civil Engineering", "Psychology"]
+  },
+  {
+    "rank": 46,
+    "name": "Northeastern University",
+    "location": "Boston, MA",
+    "type": "Private",
+    "tuition_international": 67200,
+    "enrollment_ug": 20000,
+    "acceptance_rate": 7,
+    "international_requirements": {
+      "toefl_minimum": 99,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1420-1530",
+      "act_avg": "33-35",
+      "application_fee": 75,
+      "application_platform": "Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Certification of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Engineering",
+      "College of Science",
+      "College of Social Sciences and Humanities",
+      "D'Amore-McKim School of Business",
+      "Khoury College of Computer Sciences",
+      "College of Arts, Media and Design",
+      "Bouve College of Health Sciences",
+      "School of Law",
+      "School of Public Policy and Urban Affairs"
+    ],
+    "popular_majors": ["Computer Science", "Business Administration", "Engineering", "Health Sciences", "Data Science", "Cybersecurity", "Biology", "Economics", "Political Science", "Communication Studies"]
+  },
+  {
+    "rank": 46,
+    "name": "Purdue University",
+    "location": "West Lafayette, IN",
+    "type": "Public",
+    "tuition_international": 28794,
+    "enrollment_ug": 37000,
+    "acceptance_rate": 53,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1190-1410",
+      "act_avg": "26-32",
+      "application_fee": 60,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Declaration of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Agriculture",
+      "College of Education",
+      "College of Engineering",
+      "College of Health and Human Sciences",
+      "College of Liberal Arts",
+      "College of Pharmacy",
+      "College of Science",
+      "Mitchell E. Daniels, Jr. School of Business",
+      "Polytechnic Institute",
+      "Honors College"
+    ],
+    "popular_majors": ["Computer Science", "Mechanical Engineering", "Data Science", "Electrical Engineering", "Aerospace Engineering", "Business", "Biology", "Computer Engineering", "Industrial Engineering", "Nursing"]
+  },
+  {
+    "rank": 46,
+    "name": "University of Georgia",
+    "location": "Athens, GA",
+    "type": "Public",
+    "tuition_international": 30878,
+    "enrollment_ug": 31000,
+    "acceptance_rate": 39,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Required",
+      "sat_avg": "1250-1400",
+      "act_avg": "28-32",
+      "application_fee": 70,
+      "application_platform": "Common App or UGA Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "October 15",
+        "early_decision": null,
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "Franklin College of Arts and Sciences",
+      "Terry College of Business",
+      "College of Engineering",
+      "Warnell School of Forestry and Natural Resources",
+      "College of Agricultural and Environmental Sciences",
+      "College of Education",
+      "College of Family and Consumer Sciences",
+      "Grady College of Journalism and Mass Communication",
+      "College of Environment and Design",
+      "School of Social Work",
+      "College of Public Health"
+    ],
+    "popular_majors": ["Finance", "Biology", "Marketing", "Management Information Systems", "Risk Management & Insurance", "Psychology", "Political Science", "Computer Science", "Journalism", "Public Relations"]
+  },
+  {
+    "rank": 50,
+    "name": "University of Rochester",
+    "location": "Rochester, NY",
+    "type": "Private",
+    "tuition_international": 69030,
+    "enrollment_ug": 7000,
+    "acceptance_rate": 39,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1340-1500",
+      "act_avg": "31-34",
+      "application_fee": 50,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Arts and Sciences",
+      "Hajim School of Engineering and Applied Sciences",
+      "Eastman School of Music",
+      "Simon Business School (select UG programs)",
+      "School of Nursing"
+    ],
+    "popular_majors": ["Computer Science", "Data Science", "Economics", "Biology", "Biomedical Engineering", "Music", "Political Science", "Financial Economics", "Optics", "Psychology"]
+  },
+  {
+    "rank": 51,
+    "name": "Case Western Reserve University",
+    "location": "Cleveland, OH",
+    "type": "Private",
+    "tuition_international": 62234,
+    "enrollment_ug": 5800,
+    "acceptance_rate": 30,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 115,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1370-1500",
+      "act_avg": "31-34",
+      "application_fee": 0,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "Case School of Engineering",
+      "Weatherhead School of Management",
+      "Frances Payne Bolton School of Nursing",
+      "Jack, Joseph and Morton Mandel School of Applied Social Sciences"
+    ],
+    "popular_majors": ["Biomedical Engineering", "Computer Science", "Biology", "Nursing", "Mechanical Engineering", "Biochemistry", "Aerospace Engineering", "Business Management", "Psychology", "Data Science"]
+  },
+  {
+    "rank": 51,
+    "name": "Florida State University",
+    "location": "Tallahassee, FL",
+    "type": "Public",
+    "tuition_international": 21683,
+    "enrollment_ug": 33000,
+    "acceptance_rate": 25,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1220-1370",
+      "act_avg": "27-31",
+      "application_fee": 30,
+      "application_platform": "Common App or FSU Application",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Guarantee Form"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "March 1",
+        "financial_aid_deadline": "February 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "FAMU-FSU College of Engineering",
+      "College of Business",
+      "College of Communication and Information",
+      "College of Criminology and Criminal Justice",
+      "College of Education",
+      "College of Fine Arts",
+      "College of Health and Human Sciences",
+      "College of Music",
+      "College of Nursing",
+      "College of Social Sciences and Public Policy",
+      "College of Social Work",
+      "Dedman School of Hospitality"
+    ],
+    "popular_majors": ["Finance", "Psychology", "Biology", "Criminology", "Computer Science", "Marketing", "Political Science", "English", "Exercise Science", "International Affairs"]
+  },
+  {
+    "rank": 51,
+    "name": "Texas A&M University",
+    "location": "College Station, TX",
+    "type": "Public",
+    "tuition_international": 40607,
+    "enrollment_ug": 55000,
+    "acceptance_rate": 63,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 105,
+      "sat_policy": "Required",
+      "sat_avg": "1170-1380",
+      "act_avg": "25-31",
+      "application_fee": 90,
+      "application_platform": "ApplyTexas or Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Responsibility Statement"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "December 1",
+        "financial_aid_deadline": "March 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Agriculture and Life Sciences",
+      "College of Architecture",
+      "Mays Business School",
+      "College of Education and Human Development",
+      "College of Engineering",
+      "College of Geosciences",
+      "College of Liberal Arts",
+      "College of Science",
+      "School of Performance, Visualization and Fine Arts",
+      "College of Veterinary Medicine & Biomedical Sciences",
+      "Bush School of Government and Public Service"
+    ],
+    "popular_majors": ["Engineering", "Business", "Agriculture", "Biomedical Sciences", "Computer Science", "Finance", "Mechanical Engineering", "Biology", "Political Science", "Psychology"]
+  },
+  {
+    "rank": 51,
+    "name": "Virginia Tech",
+    "location": "Blacksburg, VA",
+    "type": "Public",
+    "tuition_international": 36090,
+    "enrollment_ug": 29000,
+    "acceptance_rate": 57,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Required",
+      "sat_avg": "1220-1400",
+      "act_avg": "27-32",
+      "application_fee": 70,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Certification of Finances"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 15",
+        "early_decision": "November 15",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Engineering",
+      "College of Science",
+      "College of Liberal Arts and Human Sciences",
+      "Pamplin College of Business",
+      "College of Agriculture and Life Sciences",
+      "College of Architecture, Arts, and Design",
+      "College of Natural Resources and Environment",
+      "School of Education"
+    ],
+    "popular_majors": ["Engineering", "Computer Science", "Biology", "Business", "Finance", "Architecture", "Animal Sciences", "Human Development", "Political Science", "Communication"]
+  },
+  {
+    "rank": 51,
+    "name": "Wake Forest University",
+    "location": "Winston-Salem, NC",
+    "type": "Private",
+    "tuition_international": 67774,
+    "enrollment_ug": 5500,
+    "acceptance_rate": 21,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1350-1470",
+      "act_avg": "31-34",
+      "application_fee": 65,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 15",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College (Arts & Sciences)",
+      "School of Business",
+      "School of Engineering (new, opened 2024)"
+    ],
+    "popular_majors": ["Finance", "Economics", "Biology", "Political Science", "Communication", "Psychology", "Computer Science", "Business", "Health & Exercise Science", "Chemistry"]
+  },
+  {
+    "rank": 51,
+    "name": "William & Mary",
+    "location": "Williamsburg, VA",
+    "type": "Public",
+    "tuition_international": 48841,
+    "enrollment_ug": 6800,
+    "acceptance_rate": 33,
+    "international_requirements": {
+      "toefl_minimum": 100,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1350-1490",
+      "act_avg": "31-34",
+      "application_fee": 75,
+      "application_platform": "Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Faculty of Arts & Sciences",
+      "Raymond A. Mason School of Business",
+      "School of Education"
+    ],
+    "popular_majors": ["Government", "Biology", "Economics", "Psychology", "International Relations", "Data Science", "Computer Science", "Business", "History", "English"]
+  },
+  {
+    "rank": 57,
+    "name": "George Washington University",
+    "location": "Washington, DC",
+    "type": "Private",
+    "tuition_international": 65230,
+    "enrollment_ug": 12000,
+    "acceptance_rate": 49,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 115,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1290-1450",
+      "act_avg": "29-33",
+      "application_fee": 80,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation; WES recommended",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Columbian College of Arts & Sciences",
+      "School of Engineering and Applied Science",
+      "School of Business",
+      "Elliott School of International Affairs",
+      "Milken Institute School of Public Health",
+      "School of Nursing",
+      "Corcoran School of the Arts & Design",
+      "College of Professional Studies"
+    ],
+    "popular_majors": ["Political Science", "International Affairs", "Business", "Economics", "Computer Science", "Biology", "Journalism", "Psychology", "Public Health", "Criminal Justice"]
+  },
+  {
+    "rank": 57,
+    "name": "University of Pittsburgh",
+    "location": "Pittsburgh, PA",
+    "type": "Public",
+    "tuition_international": 39822,
+    "enrollment_ug": 24000,
+    "acceptance_rate": 42,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1280-1440",
+      "act_avg": "29-33",
+      "application_fee": 55,
+      "application_platform": "Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "Rolling (priority January 15)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "Dietrich School of Arts and Sciences",
+      "Swanson School of Engineering",
+      "College of Business Administration (Katz)",
+      "School of Computing and Information",
+      "School of Education",
+      "School of Nursing",
+      "School of Health and Rehabilitation Sciences",
+      "School of Social Work",
+      "University Honors College"
+    ],
+    "popular_majors": ["Nursing", "Computer Science", "Biology", "Finance", "Engineering", "Psychology", "Marketing", "Neuroscience", "Political Science", "Chemistry"]
+  },
+  {
+    "rank": 59,
+    "name": "Pennsylvania State University",
+    "location": "University Park, PA",
+    "type": "Public",
+    "tuition_international": 39080,
+    "enrollment_ug": 42000,
+    "acceptance_rate": 54,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1200-1390",
+      "act_avg": "27-32",
+      "application_fee": 65,
+      "application_platform": "Common App or PSU Application",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Statement Form"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "Rolling (priority February 1)",
+        "financial_aid_deadline": "February 15 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of the Liberal Arts",
+      "College of Engineering",
+      "Smeal College of Business",
+      "College of Earth and Mineral Sciences",
+      "College of Agricultural Sciences",
+      "College of Arts and Architecture",
+      "College of Education",
+      "College of Health and Human Development",
+      "College of Information Sciences and Technology",
+      "College of Nursing",
+      "Eberly College of Science",
+      "Donald P. Bellisario College of Communications"
+    ],
+    "popular_majors": ["Engineering", "Business", "Computer Science", "Biology", "Kinesiology", "Finance", "Information Sciences", "Psychology", "Economics", "Communications"]
+  },
+  {
+    "rank": 59,
+    "name": "Santa Clara University",
+    "location": "Santa Clara, CA",
+    "type": "Private",
+    "tuition_international": 63882,
+    "enrollment_ug": 6000,
+    "acceptance_rate": 42,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 115,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1310-1470",
+      "act_avg": "30-33",
+      "application_fee": 70,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 7",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "School of Engineering",
+      "Leavey School of Business"
+    ],
+    "popular_majors": ["Finance", "Computer Science & Engineering", "Communication", "Biology", "Accounting", "Marketing", "Political Science", "Mechanical Engineering", "Psychology", "Economics"]
+  },
+  {
+    "rank": 59,
+    "name": "Stony Brook University-SUNY",
+    "location": "Stony Brook, NY",
+    "type": "Public",
+    "tuition_international": 28816,
+    "enrollment_ug": 18000,
+    "acceptance_rate": 49,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1270-1430",
+      "act_avg": "28-33",
+      "application_fee": 50,
+      "application_platform": "Common App or SUNY Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering and Applied Sciences",
+      "College of Business",
+      "School of Communication and Journalism",
+      "School of Marine and Atmospheric Sciences",
+      "School of Health Professions",
+      "School of Nursing"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Health Science", "Psychology", "Business Management", "Economics", "Applied Mathematics", "Electrical Engineering", "Biochemistry", "Political Science"]
+  },
+  {
+    "rank": 59,
+    "name": "University of Minnesota, Twin Cities",
+    "location": "Minneapolis, MN",
+    "type": "Public",
+    "tuition_international": 36402,
+    "enrollment_ug": 36000,
+    "acceptance_rate": 60,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1250-1440",
+      "act_avg": "27-32",
+      "application_fee": 55,
+      "application_platform": "Common App or UMN Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts",
+      "College of Science and Engineering",
+      "Carlson School of Management",
+      "College of Biological Sciences",
+      "College of Education and Human Development",
+      "College of Design",
+      "College of Food, Agricultural and Natural Resource Sciences",
+      "School of Nursing"
+    ],
+    "popular_majors": ["Computer Science", "Psychology", "Biology", "Economics", "Finance", "Nursing", "Mechanical Engineering", "Communications", "Political Science", "Data Science"]
+  },
+  {
+    "rank": 63,
+    "name": "Fordham University",
+    "location": "New York, NY",
+    "type": "Private",
+    "tuition_international": 64624,
+    "enrollment_ug": 10000,
+    "acceptance_rate": 44,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 115,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1290-1440",
+      "act_avg": "29-33",
+      "application_fee": 70,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Fordham College at Rose Hill",
+      "Fordham College at Lincoln Center",
+      "Gabelli School of Business"
+    ],
+    "popular_majors": ["Finance", "Business Administration", "Communications", "Political Science", "Psychology", "Biology", "Economics", "English", "Computer Science", "Accounting"]
+  },
+  {
+    "rank": 64,
+    "name": "University of Miami",
+    "location": "Coral Gables, FL",
+    "type": "Private",
+    "tuition_international": 61194,
+    "enrollment_ug": 12000,
+    "acceptance_rate": 19,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1310-1460",
+      "act_avg": "30-33",
+      "application_fee": 70,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering",
+      "Miami Herbert Business School",
+      "School of Communication",
+      "Frost School of Music",
+      "School of Architecture",
+      "School of Education and Human Development",
+      "School of Nursing and Health Studies",
+      "Rosenstiel School of Marine, Atmospheric, and Earth Science"
+    ],
+    "popular_majors": ["Finance", "Biology", "Marketing", "Computer Science", "Nursing", "Music", "Marine Science", "Architecture", "Communication", "Exercise Physiology"]
+  },
+  {
+    "rank": 64,
+    "name": "University of Connecticut",
+    "location": "Storrs, CT",
+    "type": "Public",
+    "tuition_international": 43034,
+    "enrollment_ug": 19000,
+    "acceptance_rate": 54,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1240-1400",
+      "act_avg": "28-32",
+      "application_fee": 80,
+      "application_platform": "Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "December 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts and Sciences",
+      "School of Engineering",
+      "School of Business",
+      "School of Fine Arts",
+      "College of Agriculture, Health and Natural Resources",
+      "School of Education",
+      "School of Nursing",
+      "School of Pharmacy"
+    ],
+    "popular_majors": ["Business", "Psychology", "Biology", "Nursing", "Engineering", "Computer Science", "Economics", "Political Science", "Pharmacy", "Communication"]
+  },
+  {
+    "rank": 66,
+    "name": "Indiana University Bloomington",
+    "location": "Bloomington, IN",
+    "type": "Public",
+    "tuition_international": 42184,
+    "enrollment_ug": 34000,
+    "acceptance_rate": 80,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1140-1340",
+      "act_avg": "24-31",
+      "application_fee": 65,
+      "application_platform": "Common App or IU Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "Luddy School of Informatics, Computing, and Engineering",
+      "Kelley School of Business",
+      "Jacobs School of Music",
+      "School of Public Health",
+      "School of Education",
+      "Hamilton Lugar School of Global and International Studies",
+      "Eskenazi School of Art, Architecture + Design",
+      "School of Nursing",
+      "O'Neill School of Public and Environmental Affairs",
+      "Media School"
+    ],
+    "popular_majors": ["Business", "Computer Science", "Informatics", "Biology", "Finance", "Music", "Public Health", "Psychology", "Political Science", "Communication"]
+  },
+  {
+    "rank": 66,
+    "name": "Worcester Polytechnic Institute",
+    "location": "Worcester, MA",
+    "type": "Private",
+    "tuition_international": 60888,
+    "enrollment_ug": 5000,
+    "acceptance_rate": 48,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1310-1470",
+      "act_avg": "30-34",
+      "application_fee": 70,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Engineering",
+      "School of Arts & Sciences",
+      "School of Business"
+    ],
+    "popular_majors": ["Computer Science", "Mechanical Engineering", "Biomedical Engineering", "Electrical Engineering", "Chemical Engineering", "Robotics Engineering", "Data Science", "Aerospace Engineering", "Biology", "Interactive Media & Game Development"]
+  },
+  {
+    "rank": 66,
+    "name": "University of Massachusetts Amherst",
+    "location": "Amherst, MA",
+    "type": "Public",
+    "tuition_international": 40314,
+    "enrollment_ug": 24000,
+    "acceptance_rate": 57,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1250-1420",
+      "act_avg": "28-33",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 5",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Humanities and Fine Arts",
+      "College of Natural Sciences",
+      "College of Social and Behavioral Sciences",
+      "College of Engineering",
+      "Isenberg School of Management",
+      "College of Education",
+      "College of Information and Computer Sciences",
+      "College of Nursing",
+      "School of Public Health and Health Sciences",
+      "Stockbridge School of Agriculture"
+    ],
+    "popular_majors": ["Computer Science", "Business", "Psychology", "Biology", "Finance", "Engineering", "Nursing", "Kinesiology", "Economics", "Communication"]
+  },
+  {
+    "rank": 69,
+    "name": "Brandeis University",
+    "location": "Waltham, MA",
+    "type": "Private",
+    "tuition_international": 65954,
+    "enrollment_ug": 3800,
+    "acceptance_rate": 38,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 120,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1330-1490",
+      "act_avg": "30-34",
+      "application_fee": 80,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 1",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "School of Arts and Sciences",
+      "International Business School",
+      "Heller School for Social Policy and Management (graduate, select UG access)"
+    ],
+    "popular_majors": ["Biology", "Economics", "Computer Science", "Business", "Psychology", "Politics", "Neuroscience", "Health: Science, Society and Policy", "Sociology", "Mathematics"]
+  },
+  {
+    "rank": 69,
+    "name": "Tulane University",
+    "location": "New Orleans, LA",
+    "type": "Private",
+    "tuition_international": 66800,
+    "enrollment_ug": 8500,
+    "acceptance_rate": 13,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1380-1500",
+      "act_avg": "31-34",
+      "application_fee": 0,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 15",
+        "early_decision": "November 1",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Newcomb-Tulane College (Liberal Arts)",
+      "School of Science and Engineering",
+      "A.B. Freeman School of Business",
+      "School of Architecture",
+      "School of Public Health and Tropical Medicine"
+    ],
+    "popular_majors": ["Finance", "Business", "Biology", "Political Science", "Public Health", "Economics", "Psychology", "Neuroscience", "Architecture", "Environmental Studies"]
+  },
+  {
+    "rank": 69,
+    "name": "Villanova University",
+    "location": "Villanova, PA",
+    "type": "Private",
+    "tuition_international": 65464,
+    "enrollment_ug": 7000,
+    "acceptance_rate": 23,
+    "international_requirements": {
+      "toefl_minimum": 90,
+      "ielts_minimum": 7.0,
+      "duolingo_minimum": 115,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1360-1480",
+      "act_avg": "31-34",
+      "application_fee": 80,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 7"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts and Sciences",
+      "College of Engineering",
+      "Villanova School of Business",
+      "College of Nursing",
+      "College of Professional Studies"
+    ],
+    "popular_majors": ["Finance", "Biology", "Nursing", "Accounting", "Marketing", "Computer Science", "Communication", "Mechanical Engineering", "Political Science", "Economics"]
+  },
+  {
+    "rank": 72,
+    "name": "Michigan State University",
+    "location": "East Lansing, MI",
+    "type": "Public",
+    "tuition_international": 43446,
+    "enrollment_ug": 40000,
+    "acceptance_rate": 67,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1120-1320",
+      "act_avg": "24-30",
+      "application_fee": 65,
+      "application_platform": "Common App or MSU Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "Rolling (priority February 1)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Letters",
+      "College of Communication Arts and Sciences",
+      "College of Engineering",
+      "College of Natural Science",
+      "College of Social Science",
+      "Eli Broad College of Business",
+      "College of Agriculture and Natural Resources",
+      "College of Education",
+      "College of Human Medicine",
+      "College of Music",
+      "College of Nursing",
+      "Lyman Briggs College",
+      "James Madison College",
+      "Residential College in the Arts and Humanities"
+    ],
+    "popular_majors": ["Business", "Engineering", "Computer Science", "Biology", "Communication", "Kinesiology", "Psychology", "Supply Chain Management", "Finance", "Advertising"]
+  },
+  {
+    "rank": 72,
+    "name": "Pepperdine University",
+    "location": "Malibu, CA",
+    "type": "Private",
+    "tuition_international": 67132,
+    "enrollment_ug": 3700,
+    "acceptance_rate": 37,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1280-1430",
+      "act_avg": "28-33",
+      "application_fee": 65,
+      "application_platform": "Common App",
+      "financial_docs": ["ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Seaver College of Letters, Arts, and Sciences"
+    ],
+    "popular_majors": ["Business Administration", "Communication", "Sports Medicine", "Psychology", "Political Science", "Biology", "Economics", "International Studies", "Film", "Liberal Arts"]
+  },
+  {
+    "rank": 72,
+    "name": "Stevens Institute of Technology",
+    "location": "Hoboken, NJ",
+    "type": "Private",
+    "tuition_international": 63400,
+    "enrollment_ug": 4200,
+    "acceptance_rate": 41,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1340-1480",
+      "act_avg": "30-34",
+      "application_fee": 70,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 15",
+        "early_decision": "November 15",
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Charles V. Schaefer, Jr. School of Engineering and Science",
+      "School of Business",
+      "School of Systems and Enterprises",
+      "College of Arts and Letters"
+    ],
+    "popular_majors": ["Computer Science", "Mechanical Engineering", "Business & Technology", "Electrical Engineering", "Biomedical Engineering", "Quantitative Finance", "Cybersecurity", "Chemical Engineering", "Civil Engineering", "Computer Engineering"]
+  },
+  {
+    "rank": 75,
+    "name": "Clemson University",
+    "location": "Clemson, SC",
+    "type": "Public",
+    "tuition_international": 41582,
+    "enrollment_ug": 22000,
+    "acceptance_rate": 43,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1230-1390",
+      "act_avg": "27-32",
+      "application_fee": 70,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Agriculture, Forestry and Life Sciences",
+      "College of Architecture, Arts and Humanities",
+      "College of Behavioral, Social and Health Sciences",
+      "College of Business",
+      "College of Education",
+      "College of Engineering, Computing and Applied Sciences",
+      "College of Science"
+    ],
+    "popular_majors": ["Engineering", "Business", "Biology", "Computer Science", "Nursing", "Marketing", "Construction Science & Management", "Genetics", "Psychology", "Animal & Veterinary Sciences"]
+  },
+  {
+    "rank": 75,
+    "name": "Syracuse University",
+    "location": "Syracuse, NY",
+    "type": "Private",
+    "tuition_international": 63690,
+    "enrollment_ug": 15000,
+    "acceptance_rate": 41,
+    "international_requirements": {
+      "toefl_minimum": 85,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1220-1390",
+      "act_avg": "27-32",
+      "application_fee": 75,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 15",
+        "regular_decision": "January 5",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering and Computer Science",
+      "Martin J. Whitman School of Management",
+      "S.I. Newhouse School of Public Communications",
+      "College of Visual and Performing Arts",
+      "School of Architecture",
+      "School of Education",
+      "School of Information Studies (iSchool)",
+      "David B. Falk College of Sport and Human Dynamics",
+      "Maxwell School of Citizenship and Public Affairs"
+    ],
+    "popular_majors": ["Communication & Journalism", "Information Management", "Architecture", "Computer Science", "Political Science", "Finance", "Sport Management", "Television & Radio", "Public Relations", "Engineering"]
+  },
+  {
+    "rank": 75,
+    "name": "North Carolina State University",
+    "location": "Raleigh, NC",
+    "type": "Public",
+    "tuition_international": 32054,
+    "enrollment_ug": 26000,
+    "acceptance_rate": 47,
+    "international_requirements": {
+      "toefl_minimum": 85,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 115,
+      "sat_policy": "Required",
+      "sat_avg": "1260-1410",
+      "act_avg": "28-32",
+      "application_fee": 85,
+      "application_platform": "Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Statement Form"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Engineering",
+      "College of Sciences",
+      "College of Humanities and Social Sciences",
+      "Poole College of Management",
+      "College of Agriculture and Life Sciences",
+      "College of Design",
+      "College of Education",
+      "College of Natural Resources",
+      "College of Textiles",
+      "Wilson College of Textiles"
+    ],
+    "popular_majors": ["Engineering", "Computer Science", "Business Administration", "Biology", "Statistics", "Accounting", "Animal Science", "Textile Engineering", "Political Science", "Communication"]
+  },
+  {
+    "rank": 78,
+    "name": "Southern Methodist University",
+    "location": "Dallas, TX",
+    "type": "Private",
+    "tuition_international": 66526,
+    "enrollment_ug": 7400,
+    "acceptance_rate": 47,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1310-1460",
+      "act_avg": "30-33",
+      "application_fee": 60,
+      "application_platform": "Common App or Coalition App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Dedman College of Humanities and Sciences",
+      "Lyle School of Engineering",
+      "Cox School of Business",
+      "Meadows School of the Arts",
+      "Simmons School of Education and Human Development"
+    ],
+    "popular_majors": ["Finance", "Economics", "Accounting", "Computer Science", "Marketing", "Real Estate Finance", "Mechanical Engineering", "Political Science", "Film & Media Arts", "Psychology"]
+  },
+  {
+    "rank": 78,
+    "name": "University of Iowa",
+    "location": "Iowa City, IA",
+    "type": "Public",
+    "tuition_international": 33518,
+    "enrollment_ug": 22000,
+    "acceptance_rate": 84,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1100-1310",
+      "act_avg": "23-29",
+      "application_fee": 40,
+      "application_platform": "Common App or UIowa Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "Rolling (priority March 1)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts and Sciences",
+      "College of Engineering",
+      "Tippie College of Business",
+      "College of Education",
+      "College of Nursing",
+      "College of Public Health"
+    ],
+    "popular_majors": ["Business", "Engineering", "Nursing", "Psychology", "Biology", "Finance", "Communication Studies", "Computer Science", "English & Creative Writing", "Political Science"]
+  },
+  {
+    "rank": 80,
+    "name": "Baylor University",
+    "location": "Waco, TX",
+    "type": "Private",
+    "tuition_international": 57678,
+    "enrollment_ug": 14000,
+    "acceptance_rate": 49,
+    "international_requirements": {
+      "toefl_minimum": 76,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1210-1380",
+      "act_avg": "27-32",
+      "application_fee": 0,
+      "application_platform": "Common App or Baylor Application",
+      "financial_docs": ["ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "School of Engineering and Computer Science",
+      "Hankamer School of Business",
+      "School of Education",
+      "School of Music",
+      "School of Nursing",
+      "Robbins College of Health and Human Sciences"
+    ],
+    "popular_majors": ["Biology", "Finance", "Nursing", "Business", "Accounting", "Marketing", "Computer Science", "Pre-Med", "Communication", "Psychology"]
+  },
+  {
+    "rank": 80,
+    "name": "Gonzaga University",
+    "location": "Spokane, WA",
+    "type": "Private",
+    "tuition_international": 55450,
+    "enrollment_ug": 5500,
+    "acceptance_rate": 62,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1200-1380",
+      "act_avg": "26-31",
+      "application_fee": 50,
+      "application_platform": "Common App",
+      "financial_docs": ["ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 15",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "School of Engineering and Applied Science",
+      "School of Business Administration",
+      "School of Education",
+      "School of Nursing and Human Physiology"
+    ],
+    "popular_majors": ["Business Administration", "Mechanical Engineering", "Biology", "Nursing", "Psychology", "Computer Science", "Civil Engineering", "Accounting", "Political Science", "Communication Studies"]
+  },
+  {
+    "rank": 80,
+    "name": "Marquette University",
+    "location": "Milwaukee, WI",
+    "type": "Private",
+    "tuition_international": 53800,
+    "enrollment_ug": 8000,
+    "acceptance_rate": 72,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1170-1350",
+      "act_avg": "25-30",
+      "application_fee": 0,
+      "application_platform": "Common App",
+      "financial_docs": ["ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "Rolling (priority December 1)",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Klingler College of Arts and Sciences",
+      "Opus College of Engineering",
+      "College of Business Administration",
+      "College of Communication",
+      "College of Education",
+      "College of Health Sciences",
+      "College of Nursing"
+    ],
+    "popular_majors": ["Nursing", "Finance", "Marketing", "Biomedical Sciences", "Mechanical Engineering", "Exercise Physiology", "Communication", "Biology", "Accounting", "Psychology"]
+  },
+  {
+    "rank": 80,
+    "name": "University of Colorado Boulder",
+    "location": "Boulder, CO",
+    "type": "Public",
+    "tuition_international": 44346,
+    "enrollment_ug": 31000,
+    "acceptance_rate": 78,
+    "international_requirements": {
+      "toefl_minimum": 75,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1170-1370",
+      "act_avg": "26-31",
+      "application_fee": 65,
+      "application_platform": "Common App or CU Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 15",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering and Applied Science",
+      "Leeds School of Business",
+      "College of Media, Communication and Information",
+      "College of Music",
+      "School of Education",
+      "Program in Environmental Design"
+    ],
+    "popular_majors": ["Computer Science", "Business", "Integrative Physiology", "Psychology", "Engineering", "Ecology & Evolutionary Biology", "Finance", "Aerospace Engineering", "Communication", "Environmental Studies"]
+  },
+  {
+    "rank": 84,
+    "name": "Auburn University",
+    "location": "Auburn, AL",
+    "type": "Public",
+    "tuition_international": 34760,
+    "enrollment_ug": 25000,
+    "acceptance_rate": 44,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1170-1330",
+      "act_avg": "25-31",
+      "application_fee": 50,
+      "application_platform": "Common App or Auburn Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "Rolling (priority February 1)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts",
+      "Samuel Ginn College of Engineering",
+      "Raymond J. Harbert College of Business",
+      "College of Sciences and Mathematics",
+      "College of Agriculture",
+      "College of Architecture, Design and Construction",
+      "College of Education",
+      "School of Forestry and Wildlife Sciences",
+      "School of Nursing",
+      "Harrison College of Pharmacy",
+      "College of Human Sciences",
+      "College of Veterinary Medicine"
+    ],
+    "popular_majors": ["Engineering", "Business", "Pre-Veterinary", "Biology", "Finance", "Nursing", "Architecture", "Computer Science", "Aviation", "Agriculture"]
+  },
+  {
+    "rank": 84,
+    "name": "Loyola Marymount University",
+    "location": "Los Angeles, CA",
+    "type": "Private",
+    "tuition_international": 59716,
+    "enrollment_ug": 7000,
+    "acceptance_rate": 42,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1250-1400",
+      "act_avg": "28-32",
+      "application_fee": 60,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Bellarmine College of Liberal Arts",
+      "College of Business Administration",
+      "Frank R. Seaver College of Science and Engineering",
+      "School of Film and Television",
+      "College of Communication and Fine Arts",
+      "School of Education"
+    ],
+    "popular_majors": ["Film & TV Production", "Business Administration", "Communication Studies", "Psychology", "Biology", "Marketing", "Screenwriting", "Computer Science", "Accounting", "Political Science"]
+  },
+  {
+    "rank": 84,
+    "name": "Temple University",
+    "location": "Philadelphia, PA",
+    "type": "Public",
+    "tuition_international": 35338,
+    "enrollment_ug": 25000,
+    "acceptance_rate": 72,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1110-1290",
+      "act_avg": "23-29",
+      "application_fee": 55,
+      "application_platform": "Common App or Temple Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Liberal Arts",
+      "College of Science and Technology",
+      "College of Engineering",
+      "Fox School of Business",
+      "Klein College of Media and Communication",
+      "Tyler School of Art and Architecture",
+      "Boyer College of Music and Dance",
+      "College of Education and Human Development",
+      "College of Public Health",
+      "School of Sport, Tourism and Hospitality Management",
+      "School of Theater, Film and Media Arts"
+    ],
+    "popular_majors": ["Business", "Communication", "Biology", "Computer Science", "Psychology", "Finance", "Nursing", "Art", "Music", "Journalism"]
+  },
+  {
+    "rank": 84,
+    "name": "University of South Florida",
+    "location": "Tampa, FL",
+    "type": "Public",
+    "tuition_international": 17324,
+    "enrollment_ug": 38000,
+    "acceptance_rate": 43,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1150-1310",
+      "act_avg": "24-29",
+      "application_fee": 30,
+      "application_platform": "Common App or USF Application",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Certification"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "Rolling (priority March 1)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering",
+      "Muma College of Business",
+      "College of Behavioral and Community Sciences",
+      "College of Education",
+      "College of Nursing",
+      "College of Public Health",
+      "College of The Arts",
+      "College of Marine Science",
+      "Judy Genshaft Honors College"
+    ],
+    "popular_majors": ["Business", "Biomedical Sciences", "Computer Science", "Psychology", "Nursing", "Engineering", "Biology", "Health Sciences", "Criminology", "Finance"]
+  },
+  {
+    "rank": 88,
+    "name": "Drexel University",
+    "location": "Philadelphia, PA",
+    "type": "Private",
+    "tuition_international": 60555,
+    "enrollment_ug": 14000,
+    "acceptance_rate": 78,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1180-1370",
+      "act_avg": "25-31",
+      "application_fee": 50,
+      "application_platform": "Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter", "Financial Certification"],
+      "credential_evaluation": "Official transcripts with certified English translation; WES recommended",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering",
+      "LeBow College of Business",
+      "College of Computing & Informatics",
+      "Westphal College of Media Arts & Design",
+      "College of Nursing and Health Professions",
+      "School of Education",
+      "Goodwin College of Professional Studies",
+      "Pennoni Honors College",
+      "Close School of Entrepreneurship"
+    ],
+    "popular_majors": ["Computer Science", "Engineering", "Business", "Design & Merchandising", "Nursing", "Data Science", "Animation & VFX", "Game Design", "Architecture", "Biology"]
+  },
+  {
+    "rank": 88,
+    "name": "Elon University",
+    "location": "Elon, NC",
+    "type": "Private",
+    "tuition_international": 44533,
+    "enrollment_ug": 6300,
+    "acceptance_rate": 67,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1200-1350",
+      "act_avg": "26-31",
+      "application_fee": 0,
+      "application_platform": "Common App",
+      "financial_docs": ["ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 10",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "Elon College of Arts and Sciences",
+      "Martha and Spencer Love School of Business",
+      "School of Communications",
+      "School of Education",
+      "School of Health Sciences",
+      "School of Law"
+    ],
+    "popular_majors": ["Communication", "Finance", "Marketing", "Exercise Science", "Psychology", "Strategic Communications", "Biology", "Business Administration", "Political Science", "Computer Science"]
+  },
+  {
+    "rank": 88,
+    "name": "Iowa State University",
+    "location": "Ames, IA",
+    "type": "Public",
+    "tuition_international": 26498,
+    "enrollment_ug": 26000,
+    "acceptance_rate": 90,
+    "international_requirements": {
+      "toefl_minimum": 71,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 100,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1100-1320",
+      "act_avg": "22-29",
+      "application_fee": 40,
+      "application_platform": "Common App or ISU Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "Rolling (priority May 1)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Agriculture and Life Sciences",
+      "College of Design",
+      "College of Engineering",
+      "College of Human Sciences",
+      "College of Liberal Arts and Sciences",
+      "Ivy College of Business",
+      "College of Veterinary Medicine"
+    ],
+    "popular_majors": ["Engineering", "Computer Science", "Agriculture", "Business", "Biology", "Animal Science", "Kinesiology", "Finance", "Architecture", "Veterinary Medicine"]
+  },
+  {
+    "rank": 88,
+    "name": "Yeshiva University",
+    "location": "New York, NY",
+    "type": "Private",
+    "tuition_international": 50850,
+    "enrollment_ug": 2800,
+    "acceptance_rate": 56,
+    "international_requirements": {
+      "toefl_minimum": 82,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Required",
+      "sat_avg": "1230-1430",
+      "act_avg": "26-32",
+      "application_fee": 65,
+      "application_platform": "YU Application Portal",
+      "financial_docs": ["ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "Yeshiva College (men — liberal arts)",
+      "Stern College for Women",
+      "Sy Syms School of Business",
+      "Katz School of Science and Health"
+    ],
+    "popular_majors": ["Biology", "Psychology", "Finance", "Accounting", "Computer Science", "Political Science", "Economics", "Pre-Med", "Jewish Studies", "Data Analytics"]
+  },
+  {
+    "rank": 92,
+    "name": "Binghamton University-SUNY",
+    "location": "Binghamton, NY",
+    "type": "Public",
+    "tuition_international": 28816,
+    "enrollment_ug": 14000,
+    "acceptance_rate": 36,
+    "international_requirements": {
+      "toefl_minimum": 83,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1310-1440",
+      "act_avg": "29-33",
+      "application_fee": 50,
+      "application_platform": "Common App or SUNY Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "Harpur College of Arts and Sciences",
+      "Thomas J. Watson College of Engineering and Applied Science",
+      "School of Management",
+      "Decker College of Nursing and Health Sciences",
+      "College of Community and Public Affairs"
+    ],
+    "popular_majors": ["Computer Science", "Biology", "Business Administration", "Psychology", "Accounting", "Engineering", "Nursing", "Economics", "Political Science", "Mathematics"]
+  },
+  {
+    "rank": 92,
+    "name": "Colorado School of Mines",
+    "location": "Golden, CO",
+    "type": "Public",
+    "tuition_international": 44364,
+    "enrollment_ug": 5500,
+    "acceptance_rate": 54,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1300-1460",
+      "act_avg": "29-33",
+      "application_fee": 0,
+      "application_platform": "Common App",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Applied Science and Engineering",
+      "College of Earth and Society",
+      "College of Engineering and Computational Sciences"
+    ],
+    "popular_majors": ["Mechanical Engineering", "Chemical Engineering", "Computer Science", "Petroleum Engineering", "Mining Engineering", "Electrical Engineering", "Civil Engineering", "Physics", "Applied Mathematics", "Environmental Engineering"]
+  },
+  {
+    "rank": 92,
+    "name": "Howard University",
+    "location": "Washington, DC",
+    "type": "Private",
+    "tuition_international": 35198,
+    "enrollment_ug": 8000,
+    "acceptance_rate": 34,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1130-1300",
+      "act_avg": "23-28",
+      "application_fee": 45,
+      "application_platform": "Common App",
+      "financial_docs": ["ISFAA", "Bank statements"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "College of Engineering and Architecture",
+      "School of Business",
+      "School of Communications",
+      "School of Education",
+      "College of Nursing and Allied Health Sciences",
+      "College of Pharmacy",
+      "Chadwick A. Boseman College of Fine Arts"
+    ],
+    "popular_majors": ["Biology", "Journalism", "Nursing", "Political Science", "Business", "Computer Science", "Finance", "Psychology", "Communications", "Film & TV"]
+  },
+  {
+    "rank": 92,
+    "name": "University at Buffalo-SUNY",
+    "location": "Buffalo, NY",
+    "type": "Public",
+    "tuition_international": 28816,
+    "enrollment_ug": 22000,
+    "acceptance_rate": 58,
+    "international_requirements": {
+      "toefl_minimum": 79,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1170-1340",
+      "act_avg": "25-30",
+      "application_fee": 50,
+      "application_platform": "Common App or SUNY Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "Rolling (priority February 1)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "School of Engineering and Applied Sciences",
+      "School of Management",
+      "School of Architecture and Planning",
+      "School of Nursing",
+      "School of Pharmacy and Pharmaceutical Sciences",
+      "School of Public Health and Health Professions",
+      "School of Social Work",
+      "Graduate School of Education"
+    ],
+    "popular_majors": ["Computer Science", "Engineering", "Business Administration", "Psychology", "Biology", "Biomedical Sciences", "Pharmacy", "Architecture", "Communication", "Economics"]
+  },
+  {
+    "rank": 92,
+    "name": "University of Arizona",
+    "location": "Tucson, AZ",
+    "type": "Public",
+    "tuition_international": 40858,
+    "enrollment_ug": 38000,
+    "acceptance_rate": 87,
+    "international_requirements": {
+      "toefl_minimum": 70,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 100,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1080-1290",
+      "act_avg": "21-28",
+      "application_fee": 50,
+      "application_platform": "Common App or UA Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": null,
+        "regular_decision": "Rolling (priority May 1)",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Science",
+      "College of Engineering",
+      "Eller College of Management",
+      "College of Humanities",
+      "College of Social and Behavioral Sciences",
+      "College of Fine Arts",
+      "College of Agriculture, Life and Environmental Sciences",
+      "College of Education",
+      "College of Nursing",
+      "College of Optical Sciences",
+      "James E. Rogers College of Law"
+    ],
+    "popular_majors": ["Business", "Biology", "Engineering", "Psychology", "Computer Science", "Pre-Med", "Communication", "Optical Sciences", "Political Science", "Ecology & Evolutionary Biology"]
+  },
+  {
+    "rank": 97,
+    "name": "American University",
+    "location": "Washington, DC",
+    "type": "Private",
+    "tuition_international": 58548,
+    "enrollment_ug": 8500,
+    "acceptance_rate": 41,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1240-1400",
+      "act_avg": "28-32",
+      "application_fee": 75,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": null,
+        "early_decision": "November 15",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "Kogod School of Business",
+      "School of International Service",
+      "School of Communication",
+      "School of Public Affairs",
+      "School of Education"
+    ],
+    "popular_majors": ["International Studies", "Political Science", "Business Administration", "Communication", "Public Health", "Economics", "Journalism", "Computer Science", "Psychology", "Legal Studies"]
+  },
+  {
+    "rank": 97,
+    "name": "Texas Christian University",
+    "location": "Fort Worth, TX",
+    "type": "Private",
+    "tuition_international": 58360,
+    "enrollment_ug": 10000,
+    "acceptance_rate": 40,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 105,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1200-1370",
+      "act_avg": "27-31",
+      "application_fee": 0,
+      "application_platform": "Common App or TCU Application",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "February 1",
+        "financial_aid_deadline": "February 15"
+      }
+    },
+    "schools_and_colleges": [
+      "AddRan College of Liberal Arts",
+      "College of Science & Engineering",
+      "Neeley School of Business",
+      "Bob Schieffer College of Communication",
+      "College of Education",
+      "College of Fine Arts",
+      "Harris College of Nursing & Health Sciences"
+    ],
+    "popular_majors": ["Finance", "Nursing", "Marketing", "Biology", "Strategic Communication", "Supply Chain Management", "Psychology", "Computer Science", "Accounting", "Pre-Med"]
+  },
+  {
+    "rank": 97,
+    "name": "University of Denver",
+    "location": "Denver, CO",
+    "type": "Private",
+    "tuition_international": 60615,
+    "enrollment_ug": 6000,
+    "acceptance_rate": 60,
+    "international_requirements": {
+      "toefl_minimum": 80,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 110,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1230-1390",
+      "act_avg": "27-32",
+      "application_fee": 65,
+      "application_platform": "Common App",
+      "financial_docs": ["CSS Profile", "ISFAA"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": true,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": "November 1",
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "February 1"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts, Humanities & Social Sciences",
+      "College of Natural Sciences & Mathematics",
+      "Daniel Felix Ritchie School of Engineering & Computer Science",
+      "Daniels College of Business",
+      "Josef Korbel School of International Studies"
+    ],
+    "popular_majors": ["Business", "Computer Science", "Finance", "International Studies", "Psychology", "Biology", "Marketing", "Political Science", "Economics", "Environmental Science"]
+  },
+  {
+    "rank": 97,
+    "name": "University of Oregon",
+    "location": "Eugene, OR",
+    "type": "Public",
+    "tuition_international": 42186,
+    "enrollment_ug": 20000,
+    "acceptance_rate": 86,
+    "international_requirements": {
+      "toefl_minimum": 72,
+      "ielts_minimum": 6.0,
+      "duolingo_minimum": 100,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1100-1300",
+      "act_avg": "22-29",
+      "application_fee": 65,
+      "application_platform": "Common App or UO Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "January 15",
+        "financial_aid_deadline": "March 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "Lundquist College of Business",
+      "College of Design",
+      "College of Education",
+      "School of Journalism and Communication",
+      "School of Music and Dance",
+      "Clark Honors College",
+      "Knight Campus for Accelerating Scientific Impact"
+    ],
+    "popular_majors": ["Business", "Computer Science", "Journalism", "Psychology", "Biology", "Architecture", "Economics", "Environmental Studies", "Human Physiology", "Political Science"]
+  },
+  {
+    "rank": 97,
+    "name": "University of Tennessee, Knoxville",
+    "location": "Knoxville, TN",
+    "type": "Public",
+    "tuition_international": 33614,
+    "enrollment_ug": 30000,
+    "acceptance_rate": 73,
+    "international_requirements": {
+      "toefl_minimum": 70,
+      "ielts_minimum": 6.5,
+      "duolingo_minimum": 100,
+      "sat_policy": "Test-optional",
+      "sat_avg": "1130-1320",
+      "act_avg": "24-30",
+      "application_fee": 50,
+      "application_platform": "Common App or UTK Application",
+      "financial_docs": ["Bank statements", "Sponsor letter"],
+      "credential_evaluation": "Official transcripts with certified English translation",
+      "financial_aid_for_intl": false,
+      "need_blind_for_intl": false,
+      "deadlines": {
+        "early_action": "November 1",
+        "early_decision": null,
+        "regular_decision": "Rolling (priority December 15)",
+        "financial_aid_deadline": "February 1 (US residents only)"
+      }
+    },
+    "schools_and_colleges": [
+      "College of Arts and Sciences",
+      "Tickle College of Engineering",
+      "Haslam College of Business",
+      "College of Architecture and Design",
+      "College of Communication and Information",
+      "College of Education, Health and Human Sciences",
+      "Herbert College of Agriculture",
+      "College of Nursing",
+      "College of Social Work"
+    ],
+    "popular_majors": ["Business", "Engineering", "Supply Chain Management", "Finance", "Biology", "Computer Science", "Nursing", "Kinesiology", "Psychology", "Communication"]
+  }
+]

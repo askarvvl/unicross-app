@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" fill="none">
+  <!-- UniCross text - bold italic -->
+  <text x="0" y="90" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-style="italic" font-size="100" fill="#FE7743" letter-spacing="-3">UniCross</text>
+  <!-- 4-pointed star / sparkle at top right -->
+  <g transform="translate(480, 0)">
+    <!-- Main elongated star -->
+    <path d="M50 0 C52 20 60 35 95 42 C60 49 52 64 50 85 C48 64 40 49 5 42 C40 35 48 20 50 0Z" fill="#FE7743"/>
+    <!-- Smaller secondary sparkle -->
+    <path d="M80 5 C81 17 85 22 100 25 C85 28 81 33 80 45 C79 33 75 28 60 25 C75 22 79 17 80 5Z" fill="#FE7743"/>
+  </g>
+</svg>
