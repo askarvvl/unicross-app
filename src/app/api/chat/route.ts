@@ -1,24 +1,29 @@
 /**
- * AI Chat — personalized counselor bot powered by Kimi K2.5 (Moonshot AI).
+ * AI Chat — personalized counselor bot.
  *
  * POST /api/chat
  *   body: { message, history?, profile? }
  *   reply: { data: { reply }, error }
  *
- * Moonshot's API is OpenAI-compatible, so we speak the standard
- * chat-completions protocol. kimi-k2.5 is a reasoning model:
- *   - temperature is locked to 1 (Moonshot rejects other values)
- *   - responses contain BOTH `content` (final answer) and
- *     `reasoning_content` (chain of thought) — we only ever return
- *     `content` to the client so the internal monologue stays hidden
- *   - `max_tokens` needs to be generous (~2500) so the reasoning phase
- *     doesn't consume the entire budget before an answer is produced
+ * Primary provider: Kimi K2.5 (Moonshot AI).
+ *   Moonshot's API is OpenAI-compatible, so we speak the standard
+ *   chat-completions protocol. kimi-k2.5 is a reasoning model:
+ *     - temperature is locked to 1 (Moonshot rejects other values)
+ *     - responses contain BOTH `content` (final answer) and
+ *       `reasoning_content` (chain of thought) — we only ever return
+ *       `content` to the client so the internal monologue stays hidden
+ *     - `max_tokens` needs to be generous (~2500) so the reasoning phase
+ *       doesn't consume the entire budget before an answer is produced
+ *   Enabled when CHATBOT_API_KEY is set.
  *
- * All of these knobs are env-configurable so swapping to a non-reasoning
- * Kimi model (e.g. kimi-k2-0905-preview) is a one-line change.
+ * Fallback provider: Claude Sonnet (Anthropic).
+ *   Used automatically when CHATBOT_API_KEY is NOT set but
+ *   ANTHROPIC_API_KEY is. Claude uses a different message format (system
+ *   prompt is top-level, not a message) — we adapt the OpenAI-shaped
+ *   request to Anthropic's shape inside the handler.
  *
  * SECURITY:
- *   - API key is server-side only — never leaves this route.
+ *   - API keys are server-side only — never leave this route.
  *   - Simple in-memory rate limit (20 req / min / IP).
  *   - Zod validates all input before we touch the upstream provider.
  *   - Upstream error bodies are logged server-side but never exposed
@@ -26,6 +31,7 @@
  */
 
 import { NextResponse } from 'next/server';
+import Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
 
 // ─── Constants ──────────────────────────────────────────────────────
@@ -241,7 +247,8 @@ export async function POST(request: Request) {
     const { message, history = [], profile } = parsed.data;
 
     // ---- Env check ----
-    const apiKey = process.env.CHATBOT_API_KEY;
+    const kimiApiKey = process.env.CHATBOT_API_KEY;
+    const anthropicApiKey = process.env.ANTHROPIC_API_KEY;
     const baseUrl = process.env.CHATBOT_BASE_URL ?? DEFAULT_BASE_URL;
     const model = process.env.CHATBOT_MODEL ?? DEFAULT_MODEL;
     const temperature = process.env.CHATBOT_TEMPERATURE
@@ -251,87 +258,138 @@ export async function POST(request: Request) {
       ? Number(process.env.CHATBOT_MAX_TOKENS)
       : DEFAULT_MAX_TOKENS;
 
-    if (!apiKey) {
+    if (!kimiApiKey && !anthropicApiKey) {
       return NextResponse.json(
         {
           data: null,
           error:
-            'Chat is not configured. Add CHATBOT_API_KEY to .env.local and restart the server.',
+            'Chat is not configured. Add CHATBOT_API_KEY (Kimi) or ANTHROPIC_API_KEY (Claude) to the environment and redeploy.',
         },
         { status: 503 }
       );
     }
 
-    // ---- Build OpenAI-compatible message array ----
-    const messages = [
-      { role: 'system', content: buildSystemPrompt(profile) },
-      ...history.map((m) => ({ role: m.role, content: m.content })),
-      { role: 'user', content: message },
-    ];
+    const systemPrompt = buildSystemPrompt(profile);
+    let reply = '';
 
-    // ---- Upstream call ----
-    const upstreamRes = await fetch(`${baseUrl}/chat/completions`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${apiKey}`,
-      },
-      body: JSON.stringify({
-        model,
-        messages,
-        temperature,
-        max_tokens: maxTokens,
-      }),
-    });
+    if (kimiApiKey) {
+      // ─── Primary: Kimi K2.5 via Moonshot (OpenAI-compatible) ──────
+      const messages = [
+        { role: 'system', content: systemPrompt },
+        ...history.map((m) => ({ role: m.role, content: m.content })),
+        { role: 'user', content: message },
+      ];
 
-    if (!upstreamRes.ok) {
-      // Try to read the body for server-side logging, but never leak it.
-      let upstreamBody = '';
-      try {
-        upstreamBody = await upstreamRes.text();
-      } catch {
-        /* ignore */
+      const upstreamRes = await fetch(`${baseUrl}/chat/completions`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${kimiApiKey}`,
+        },
+        body: JSON.stringify({
+          model,
+          messages,
+          temperature,
+          max_tokens: maxTokens,
+        }),
+      });
+
+      if (!upstreamRes.ok) {
+        let upstreamBody = '';
+        try {
+          upstreamBody = await upstreamRes.text();
+        } catch {
+          /* ignore */
+        }
+        console.error(
+          '[chat] kimi upstream error',
+          upstreamRes.status,
+          upstreamRes.statusText,
+          upstreamBody.slice(0, 500)
+        );
+        return NextResponse.json(
+          {
+            data: null,
+            error:
+              'The chat service is temporarily unavailable. Please try again.',
+          },
+          { status: 502 }
+        );
       }
-      console.error(
-        '[chat] upstream error',
-        upstreamRes.status,
-        upstreamRes.statusText,
-        upstreamBody.slice(0, 500)
-      );
-      return NextResponse.json(
-        {
-          data: null,
-          error:
-            'The chat service is temporarily unavailable. Please try again.',
-        },
-        { status: 502 }
-      );
-    }
 
-    const upstreamJson = (await upstreamRes.json()) as UpstreamResponse;
+      const upstreamJson = (await upstreamRes.json()) as UpstreamResponse;
+      // Extract ONLY visible content — never leak reasoning_content.
+      const rawContent = upstreamJson.choices?.[0]?.message?.content ?? '';
+      reply = rawContent.trim();
 
-    // Extract ONLY the visible content — never return reasoning_content.
-    const rawContent = upstreamJson.choices?.[0]?.message?.content ?? '';
-    const reply = rawContent.trim();
+      if (!reply) {
+        const finishReason =
+          upstreamJson.choices?.[0]?.finish_reason ?? 'unknown';
+        console.error(
+          '[chat] empty reply from kimi',
+          model,
+          'finish_reason=',
+          finishReason
+        );
+        return NextResponse.json(
+          {
+            data: null,
+            error:
+              'The model ran out of tokens before finishing its answer. Please try a shorter question or try again.',
+          },
+          { status: 502 }
+        );
+      }
+    } else {
+      // ─── Fallback: Claude Sonnet via Anthropic ────────────────────
+      // Claude takes `system` as a top-level parameter, not a message.
+      const client = new Anthropic({ apiKey: anthropicApiKey! });
 
-    if (!reply) {
-      // The model consumed its budget on reasoning without producing a
-      // final answer. Log it and ask the user to try again.
-      const finishReason = upstreamJson.choices?.[0]?.finish_reason ?? 'unknown';
-      console.error(
-        '[chat] empty reply from model',
-        model,
-        'finish_reason=',
-        finishReason
-      );
-      return NextResponse.json(
-        {
-          data: null,
-          error:
-            'The model ran out of tokens before finishing its answer. Please try a shorter question or try again.',
-        },
-        { status: 502 }
-      );
+      const anthropicMessages = [
+        ...history.map((m) => ({
+          role: m.role as 'user' | 'assistant',
+          content: m.content,
+        })),
+        { role: 'user' as const, content: message },
+      ];
+
+      try {
+        const response = await client.messages.create({
+          model: 'claude-sonnet-4-20250514',
+          max_tokens: 1024,
+          system: systemPrompt,
+          messages: anthropicMessages,
+        });
+
+        const textBlock = response.content.find(
+          (block) => block.type === 'text'
+        );
+        if (textBlock && textBlock.type === 'text') {
+          reply = textBlock.text.trim();
+        }
+      } catch (err) {
+        console.error('[chat] anthropic upstream error', err);
+        return NextResponse.json(
+          {
+            data: null,
+            error:
+              'The chat service is temporarily unavailable. Please try again.',
+          },
+          { status: 502 }
+        );
+      }
+
+      if (!reply) {
+        console.error('[chat] empty reply from anthropic');
+        return NextResponse.json(
+          {
+            data: null,
+            error:
+              'The assistant did not return an answer. Please try again.',
+          },
+          { status: 502 }
+        );
+      }
     }
 
     return NextResponse.json({ data: { reply }, error: null });
